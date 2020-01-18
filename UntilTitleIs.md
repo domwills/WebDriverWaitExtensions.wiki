@@ -1,16 +1,16 @@
-Method:  
+**Method:**  
 `Wait.UntilTitleIs(string title)`  
 
-Summary:  
+**Summary:**  
 An expectation for checking the title of a page.
 
-Param:  
+**Param:**  
 The expected title, which must be an exact match.
 
-Returns:  
+**Returns:**  
 `true` when the title matches; otherwise, `false`.
 
-Usage:  
+**Usage:**  
 `var driver = new ChromeDriver();`  
 `var wait = new WebDriverWait(driver, TimeSpan.FromSeconds(5));`  
 `wait.UntilTitleIs("titleToCheck");`
