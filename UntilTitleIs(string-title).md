@@ -16,6 +16,7 @@ An expectation for checking the title of a page.
 ```c#
 var driver = new ChromeDriver();
 var wait = new WebDriverWait(driver, TimeSpan.FromSeconds(5));    
+
 wait.UntilTitleIs("titleToCheck");
 ```
 **Exception example:**
