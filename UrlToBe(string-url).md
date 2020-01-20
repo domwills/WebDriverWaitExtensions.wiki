@@ -22,7 +22,7 @@ wait.UrlToBe("https://www.example.com");
 
 **Exception example:**  
 ```
-Message: WebDriverWaitExtensions.NotExpectedException : The URL doesn't match 'https://www.example.com'  
+Message: WebDriverWaitExtensions.NotExpectedException : The URL doesn't match 'https://www.example.com'.
 
 Current URL: https://www.different.com
 Expected URL: https://www.example.com
