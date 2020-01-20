@@ -1,13 +1,13 @@
 **Method:**  
 ```c#
-Wait.UntilTitleContains(string title)
+UntilTitleContains(string title)
 ```
 
 **Summary:**  
 An expectation for checking that the title of a page contains a case-sensitive substring.
 
-**Param:**  
-The fragment of title expected.
+**Parameter:**  
+`title` - the fragment of title expected.
 
 **Returns:**  
 `true` when the title matches; otherwise, `NotExpectedException`.
@@ -16,6 +16,7 @@ The fragment of title expected.
 ```c#
 var driver = new ChromeDriver();
 var wait = new WebDriverWait(driver, TimeSpan.FromSeconds(5));    
+
 wait.TitleContains("fragmentToCheck");
 ```
 
