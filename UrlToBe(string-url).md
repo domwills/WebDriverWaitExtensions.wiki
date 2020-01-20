@@ -16,6 +16,7 @@ The URL that the page should be on.
 ```c#
 var driver = new ChromeDriver();
 var wait = new WebDriverWait(driver, TimeSpan.FromSeconds(5));    
+
 wait.UrlToBe("https://www.example.com");
 ```  
 
