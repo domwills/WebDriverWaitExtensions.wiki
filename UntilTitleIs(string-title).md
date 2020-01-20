@@ -1,6 +1,6 @@
 **Method:**  
 ```c#
-Wait.UntilTitleIs(string title)
+UntilTitleIs(string title)
 ```
 
 **Summary:**  
