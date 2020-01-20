@@ -11,6 +11,6 @@ The expected title, which must be an exact match.
 `true` when the title matches; otherwise, `false`.
 
 **Usage:**  
-`var driver = new ChromeDriver();  
-`var wait = new WebDriverWait(driver, TimeSpan.FromSeconds(5));    
+`var driver = new ChromeDriver();`  
+`var wait = new WebDriverWait(driver, TimeSpan.FromSeconds(5));`      
 `wait.UntilTitleIs("titleToCheck");`
