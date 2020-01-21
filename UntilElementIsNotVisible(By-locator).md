@@ -9,7 +9,7 @@ An expectation for checking that an element is either invisible or not present o
 `locator` -  the locator used to find the element.  
 
 **Returns:**  
-'true' if the element is not displayed; otherwise, 'NotExpectedException'.  
+`true` if the element is not displayed; otherwise, `NotExpectedException`.  
 
 **Usage:**  
 ```c#
