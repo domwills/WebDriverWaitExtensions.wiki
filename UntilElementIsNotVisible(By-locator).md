@@ -19,7 +19,7 @@ var wait = new WebDriverWait(driver, TimeSpan.FromSeconds(5));
 wait.UntilElementIsNotVisible(By.Id("myId")); 
 ```
 
-**Exception example**  
+**Exception example:**  
 ```
 Message: WebDriverWaitExtensions.NotExpectedException : The element is still visible.
 
