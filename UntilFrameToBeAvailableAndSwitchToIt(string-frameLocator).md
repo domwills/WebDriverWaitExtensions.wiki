@@ -16,5 +16,5 @@ An expectation for checking whether the given frame is available to switch to. I
 var driver = new ChromeDriver();
 var wait = new WebDriverWait(driver, TimeSpan.FromSeconds(5));    
 
-wait.FrameToBeAvailableAndSwitchToIt("myLocator"); 
+wait.UntilFrameToBeAvailableAndSwitchToIt("myLocator"); 
 ```
