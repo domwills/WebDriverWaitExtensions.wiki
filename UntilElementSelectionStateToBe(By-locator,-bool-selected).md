@@ -10,7 +10,7 @@ An expectation for checking if the given element is in correct state.
 `selected` - selected or not selected.  
 
 **Returns:**  
-The `IWebElement` once the given element is in correct state; otherwise, `NoSuchElementException` if the element is not found or `NotExpectedException` if the element is not in correct state.
+The `IWebElement` once the given element is in the correct state; otherwise, `NoSuchElementException` if the element is not found or `NotExpectedException` if the element is not in the correct state.
 
 **Usage:**  
 ```c#
