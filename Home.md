@@ -33,7 +33,7 @@ wait.UntilTitleIs("titleToCheck", 20);
 ## Methods
 [UntilTitleIs(string title)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTitleIs(string-title))  
 [UntilTitleContains(string title)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTitleContains(string-title))  
-[UntilUrlToBe(string url)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UrlToBe(string-url))  
+[UntilUrlToBe(string url)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilUrlToBe(string-url))  
 [UntilUrlContains(string fraction)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilUrlContains(string-fraction))  
 [UntilElementExists(By locator)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilElementExists(By-locator))  
 [UntilElementIsVisible(By locator)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilElementIsVisible(By-locator))   
