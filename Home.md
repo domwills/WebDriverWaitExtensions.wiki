@@ -2,7 +2,7 @@
 
 ## Description
 
-This is an extension class for a WebDriverWait object which provides helpful wait conditions. This builds on the Expected Conditions class which was previously included with Selenium. Each method will now provide a meaningful exception rather than the standard WebDriverTimeoutException exception.  
+This is an extension class for the WebDriverWait object which provides helpful wait conditions. This builds on the Expected Conditions class which was previously included with Selenium. Each method will now provide a meaningful exception rather than the standard WebDriverTimeoutException exception.  
   
 **Old error message:**
 ```
@@ -15,7 +15,21 @@ Message: WebDriverWaitExtensions.NotExpectedException : The URL doesn't match 'w
 Current URL: www.example.co.uk
 Expected URL: www.different.com
 ```
+## Usage
+The package will provide extension methods which can be used as follows:
+```c#
+var driver = new ChromeDriver();
+var wait = new WebDriverWait(driver, TimeSpan.FromSeconds(5));    
 
+wait.UntilTitleIs("titleToCheck");
+```
+Every method will allow you to provide an `int` which can be used to override the WebDriverWait timeout property. The code below would wait 20 seconds for the expected condition instead of the 5 seconds which was set when the object was created.
+```c#
+var driver = new ChromeDriver();
+var wait = new WebDriverWait(driver, TimeSpan.FromSeconds(5));    
+
+wait.UntilTitleIs("titleToCheck", 20);
+```
 ## Methods
 [UntilTitleIs(string title)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTitleIs(string-title))  
 [UntilTitleContains(string title)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTitleContains(string-title))  
