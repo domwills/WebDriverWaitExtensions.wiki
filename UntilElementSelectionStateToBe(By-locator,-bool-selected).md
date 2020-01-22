@@ -3,7 +3,7 @@
 UntilElementSelectionStateToBe(By locator, bool selected)
 ```
 **Summary:**  
-An expectation for checking if the given element is in correct state.
+An expectation for checking if the given element is in the correct state.
 
 **Parameter:**  
 `locator` -  the locator used to find the element.  
@@ -17,7 +17,7 @@ The `IWebElement` once the given element is in the correct state; otherwise, `No
 var driver = new ChromeDriver();
 var wait = new WebDriverWait(driver, TimeSpan.FromSeconds(5));    
 
-wait.UntilElementSelectionStateToBe(By.Id("myId")); 
+wait.UntilElementSelectionStateToBe(By.Id("myId"), true); 
 ```
 
 **Exception example:**  
