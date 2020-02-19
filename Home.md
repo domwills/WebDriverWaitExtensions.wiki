@@ -48,7 +48,7 @@ wait.UntilTitleIs("titleToCheck", 20);
 [UntilTextToBePresentInElementCssValue(IWebElement element, string cssValue, string text)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTextToBePresentInElementCssValue(IWebElement-element,-string-cssValue,-string-text))  
 [UntilTextToBePresentInElementValue(By locator, string text)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTextToBePresentInElementValue(By-locator,-string-text))  
 [UntilTextToBePresentInElementValue(IWebElement element, string text)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTextToBePresentInElementValue(IWebElement-element,-string-text))  
-[UntilTextToMatchElementText(By locator, string text)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTextToMatchElementText(By-locator,-string-text)) 
+[UntilTextToMatchElementText(By locator, string text)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTextToMatchElementText(By-locator,-string-text))  
 [UntilTextToMatchElementText(IWebElement element, string text)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTextToMatchElementText(IWebElement-element,-string-text))   
 [UntilTextToMatchElementAttribute(By locator, string attribute, string text)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTextToMatchElementAttribute(By-locator,-string-attribute,-string-text))  
 [UntilTextToMatchElementAttribute(IWebElement element, string attribute, string text)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTextToMatchElementAttribute(IWebElement-element,-string-attribute,-string-text))  
