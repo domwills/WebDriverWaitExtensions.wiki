@@ -42,8 +42,16 @@ wait.UntilTitleIs("titleToCheck", 20);
 [UntilElementIsNotVisible(IWebElement element)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilElementIsNotVisible(IWebElement-element))  
 [UntilTextToBePresentInElement(By locator, string text)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTextToBePresentInElement(By-locator,-string-text))  
 [UntilTextToBePresentInElement(IWebElement element, string text)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTextToBePresentInElement(IWebElement-element,-string-text))  
+UntilTextToBePresentInElementAttribute(By locator, string attribute, string text)  
+UntilTextToBePresentInElementAttribute(IWebElement element, string attribute, string text)  
+UntilTextToBePresentInElementCssValue(By locator, string cssValue, string text)  
+UntilTextToBePresentInElementCssValue(IWebElement element, string cssValue, string text)  
 [UntilTextToBePresentInElementValue(By locator, string text)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTextToBePresentInElementValue(By-locator,-string-text))  
 [UntilTextToBePresentInElementValue(IWebElement element, string text)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTextToBePresentInElementValue(IWebElement-element,-string-text))  
+UntilTextToMatchElementText  
+UntilTextToMatchElementAttribute  
+UntilTextToMatchElementCssValue  
+UntilTextToMatchElementValue  
 [UntilFrameToBeAvailableAndSwitchToIt(string frameLocator)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilFrameToBeAvailableAndSwitchToIt(string-frameLocator))  
 [UntilFrameToBeAvailableAndSwitchToIt(By locator)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilFrameToBeAvailableAndSwitchToIt(By-locator))  
 [UntilElementToBeClickable(By locator)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilElementToBeClickable(By-locator))  
