@@ -42,16 +42,20 @@ wait.UntilTitleIs("titleToCheck", 20);
 [UntilElementIsNotVisible(IWebElement element)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilElementIsNotVisible(IWebElement-element))  
 [UntilTextToBePresentInElement(By locator, string text)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTextToBePresentInElement(By-locator,-string-text))  
 [UntilTextToBePresentInElement(IWebElement element, string text)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTextToBePresentInElement(IWebElement-element,-string-text))  
-UntilTextToBePresentInElementAttribute(By locator, string attribute, string text)  
-UntilTextToBePresentInElementAttribute(IWebElement element, string attribute, string text)  
-UntilTextToBePresentInElementCssValue(By locator, string cssValue, string text)  
-UntilTextToBePresentInElementCssValue(IWebElement element, string cssValue, string text)  
+[UntilTextToBePresentInElementAttribute(By locator, string attribute, string text)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTextToBePresentInElementAttribute(By-locator,-string-attribute,-string-text))  
+[UntilTextToBePresentInElementAttribute(IWebElement element, string attribute, string text)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTextToBePresentInElementAttribute(IWebElement-element,-string-attribute,-string-text))  
+[UntilTextToBePresentInElementCssValue(By locator, string cssValue, string text)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTextToBePresentInElementCssValue(By-locator,-string-cssValue,-string-text))  
+[UntilTextToBePresentInElementCssValue(IWebElement element, string cssValue, string text)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTextToBePresentInElementCssValue(IWebElement-element,-string-cssValue,-string-text))  
 [UntilTextToBePresentInElementValue(By locator, string text)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTextToBePresentInElementValue(By-locator,-string-text))  
 [UntilTextToBePresentInElementValue(IWebElement element, string text)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTextToBePresentInElementValue(IWebElement-element,-string-text))  
-UntilTextToMatchElementText  
-UntilTextToMatchElementAttribute  
-UntilTextToMatchElementCssValue  
-UntilTextToMatchElementValue  
+[UntilTextToMatchElementText(By locator, string text)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTextToMatchElementText(By-locator,-string-text)) 
+[UntilTextToMatchElementText(IWebElement element, string text)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTextToMatchElementText(IWebElement-element,-string-text))   
+[UntilTextToMatchElementAttribute(By locator, string attribute, string text)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTextToMatchElementAttribute(By-locator,-string-attribute,-string-text))  
+[UntilTextToMatchElementAttribute(IWebElement element, string attribute, string text)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTextToMatchElementAttribute(IWebElement-element,-string-attribute,-string-text))  
+[UntilTextToMatchElementCssValue(By locator, string cssValue, string text)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTextToMatchElementCssValue(By-locator,-string-cssValue,-string-text))  
+[UntilTextToMatchElementCssValue(IWebElement element, string cssValue, string text)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTextToMatchElementCssValue(IWebElement-element,-string-cssValue,-string-text))  
+[UntilTextToMatchElementValue(By locator, string text)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTextToMatchElementValue(By-locator,-string-text))  
+[UntilTextToMatchElementValue(IWebElement element, string text)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTextToMatchElementValue(IWebElement-element,-string-text))  
 [UntilFrameToBeAvailableAndSwitchToIt(string frameLocator)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilFrameToBeAvailableAndSwitchToIt(string-frameLocator))  
 [UntilFrameToBeAvailableAndSwitchToIt(By locator)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilFrameToBeAvailableAndSwitchToIt(By-locator))  
 [UntilElementToBeClickable(By locator)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilElementToBeClickable(By-locator))  
