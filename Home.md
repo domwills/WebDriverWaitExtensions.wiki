@@ -40,6 +40,8 @@ wait.UntilTitleIs("titleToCheck", 20);
 [UntilElementIsVisible(IWebElement element)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilElementIsVisible(IWebElement-element))  
 [UntilElementIsNotVisible(By locator)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilElementIsNotVisible(By-locator))  
 [UntilElementIsNotVisible(IWebElement element)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilElementIsNotVisible(IWebElement-element))  
+[UntilTextIsNotPresentInElement(By locator, string text)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTextIsNotPresentInElement(By-locator,-string-text))    
+[UntilTextIsNotPresentInElement(IWebElement element, string text)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTextIsNotPresentInElement(IWebElement-element,-string-text))  
 [UntilTextToBePresentInElement(By locator, string text)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTextToBePresentInElement(By-locator,-string-text))  
 [UntilTextToBePresentInElement(IWebElement element, string text)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTextToBePresentInElement(IWebElement-element,-string-text))  
 [UntilTextToBePresentInElementAttribute(By locator, string attribute, string text)](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTextToBePresentInElementAttribute(By-locator,-string-attribute,-string-text))  
