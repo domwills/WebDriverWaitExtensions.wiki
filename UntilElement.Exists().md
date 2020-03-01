@@ -3,7 +3,7 @@
 UntilElement().Exists()
 ```
 
-**Variations**
+**Variations:**
 ```c#
 UntilElement().Exists(By locator)
 UntilElement().Exists(By locator, int waitTimeInSeconds)
@@ -14,7 +14,7 @@ An expectation for checking that an element is present on the DOM of a page. Thi
 
 **Parameters:**  
 `locator` - the locator used to find the element.  
-`waitTimeInSeconds` - the time in seconds which be used to overwrite the WebDriverWait timeout. 
+`waitTimeInSeconds` - the time in seconds which is used to overwrite the WebDriverWait timeout. 
 
 **Returns:**  
 The `IWebElement` once it is located; otherwise, `NoSuchElementException`.  
@@ -24,5 +24,5 @@ The `IWebElement` once it is located; otherwise, `NoSuchElementException`.
 var driver = new ChromeDriver();
 var wait = new WebDriverWait(driver, TimeSpan.FromSeconds(5));    
 
-wait.UntilElementExists(By.Id("myId"));
+wait.UntilElement().Exists(By.Id("myId"));
 ```
