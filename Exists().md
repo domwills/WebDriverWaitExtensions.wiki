@@ -1,3 +1,6 @@
+**Summary:**  
+An expectation for checking that an element is present on the DOM of a page. This does not necessarily mean that the element is visible.  
+
 **Method:**  
 ```c#
 UntilElement().Exists()
@@ -8,9 +11,6 @@ UntilElement().Exists()
 UntilElement().Exists(By locator)
 UntilElement().Exists(By locator, int waitTimeInSeconds)
 ```
-
-**Summary:**  
-An expectation for checking that an element is present on the DOM of a page. This does not necessarily mean that the element is visible.  
 
 **Parameters:**  
 `locator` - the locator used to find the element.  
