@@ -18,7 +18,7 @@ UntilText().IsNotPresentInElementAttribute(IWebElement element, string attribute
 `locator` -  the locator used to find the element.  
 `element` - the WebElement.  
 `attribute` - the attribute which will be compared.  
-`text` - the text not to be present in the element attribute.
+`text` - the text not to be present in the element attribute.  
 `waitTimeInSeconds` - the time in seconds which is used to overwrite the WebDriverWait timeout.
 
 **Returns:**  
