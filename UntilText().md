@@ -1,4 +1,4 @@
-The `UntilText` object will provide expected conditions that will be related to text in various locations throughout the web page.
+The `UntilText()` method will provide expected conditions that will be related to text in various locations throughout the web page.
 
 **Methods:**  
 IsNotPresentInElementAttribute()  
