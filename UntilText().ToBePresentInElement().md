@@ -3,7 +3,7 @@ An expectation for checking if the given text is present in the element that mat
 
 **Method:**  
 ```c#
-UntilText().ToBePresentInElement(By locator, string text)
+UntilText().ToBePresentInElement()
 ```
 
 **Variations:**  
