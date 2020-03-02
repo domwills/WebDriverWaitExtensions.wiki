@@ -36,5 +36,5 @@ wait.UntilText().IsNotPresentInElementCssValue(By.Id("myId"), "cssValue", "examp
 ```
 Message: WebDriverWaitExtensions.NotExpectedException : The element CSS value 'cssValue' does not contain 'example text'.
 
-Css value text: example text
+CSS value text: example text
 ```
