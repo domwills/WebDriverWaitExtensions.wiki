@@ -1,4 +1,4 @@
-The `UntilElement` object will provide expected conditions that will be related to the `IWebElement` object.  
+The `UntilElement()` method will provide expected conditions that will be related to the `IWebElement` object.  
 
 **Methods:**  
 [DoesNotExist()](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/DoesNotExist())  
