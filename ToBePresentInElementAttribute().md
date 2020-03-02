@@ -14,7 +14,7 @@ UntilText().ToBePresentInElementAttribute(IWebElement element, string attribute,
 UntilText().ToBePresentInElementAttribute(IWebElement element, string attribute, string text, int waitTimeInSeconds)
 ```
 
-**Parameter:**  
+**Parameters:**  
 `locator` -  the locator used to find the element.  
 `element` - the WebElement.  
 `attribute` - the attribute which will be compared.  
