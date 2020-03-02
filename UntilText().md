@@ -5,7 +5,7 @@ The `UntilText()` method will provide expected conditions that will be related t
 [IsNotPresentInElementAttribute()](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/IsNotPresentInElementAttribute())  
 [IsNotPresentInElementCssValue()](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/IsNotPresentInElementCssValue())  
 [IsNotPresentInElementValue() ](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/IsNotPresentInElementValue())  
-ToBePresentInElementAttribute()  
+[ToBePresentInElementAttribute()](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/ToBePresentInElementAttribute())  
 ToBePresentInElementCssValue()  
 ToBePresentInElement()  
 ToBePresentInElementValue()  
