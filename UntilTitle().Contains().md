@@ -3,7 +3,7 @@ An expectation for checking that the title of a page contains a case-sensitive s
 
 **Method:**  
 ```c#
-UntilTitle().Contains(string title)
+UntilTitle().Contains()
 ```
 
 **Variations:**  
