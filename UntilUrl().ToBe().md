@@ -3,7 +3,7 @@ An expectation for the URL of the current page to be a specific URL.
 
 **Method:**  
 ```c#
-UntilUrl().ToBe(string url)
+UntilUrl().ToBe()
 ```
 
 **Variations:**  
