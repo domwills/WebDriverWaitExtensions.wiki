@@ -15,7 +15,7 @@ UntilElement().ToBeSelected(IWebElement element, int waitTimeInSeconds)
 ```  
 
 **Parameters:**  
-`locator` -  the locator used to find the element.
+`locator` -  the locator used to find the element.  
 `element` - the web element.  
 `waitTimeInSeconds` - the time in seconds which is used to overwrite the WebDriverWait timeout.  
 
