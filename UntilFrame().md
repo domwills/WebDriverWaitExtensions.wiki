@@ -1,4 +1,4 @@
-The `UntilFrame` object will provide expected conditions that will be related to a Frame object.
+The `UntilFrame()` method will provide expected conditions that will be related to a Frame object.
 
 **Methods:**  
-ToBeAvailableAndSwitchToIt()  
+[ToBeAvailableAndSwitchToIt()](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/ToBeAvailableAndSwitchToIt())  
