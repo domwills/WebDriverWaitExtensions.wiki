@@ -1,5 +1,5 @@
-The `UntilTitle` object will provide expected conditions that will be related to the web page title.
+The `UntilTitle()` method will provide expected conditions that will be related to the web page title.
 
 **Methods:**  
-Contains()  
-Is()
+[Contains()](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/Contains())  
+[Is()](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/Is())  
