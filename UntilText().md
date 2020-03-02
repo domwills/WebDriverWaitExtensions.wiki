@@ -1,9 +1,9 @@
 The `UntilText()` method will provide expected conditions that will be related to text in various locations throughout the web page.
 
 **Methods:**  
+IsNotPresentInElement()  
 IsNotPresentInElementAttribute()  
 IsNotPresentInElementCssValue()  
-IsNotPresentInElement()  
 IsNotPresentInElementValue()  
 ToBePresentInElementAttribute()  
 ToBePresentInElementCssValue()  
