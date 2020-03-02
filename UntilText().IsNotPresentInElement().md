@@ -3,7 +3,7 @@ An expectation for checking if the given text is not present in the element that
 
 **Method:**  
 ```c#
-UntilText().IsNotPresentInElement(By locator, string text)
+UntilText().IsNotPresentInElement()
 ```
 
 **Variations:**  
