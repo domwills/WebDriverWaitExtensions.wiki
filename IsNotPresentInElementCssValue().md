@@ -18,7 +18,7 @@ UntilText().IsNotPresentInElementCssValue(IWebElement element, string cssValue, 
 `locator` -  the locator used to find the element.  
 `element` - the WebElement.  
 `cssValue` - the CSS value which will be compared.  
-`text` - the text not to be present in the element attribute.  
+`text` - the text not to be present in the element CSS value.  
 `waitTimeInSeconds` - the time in seconds which is used to overwrite the WebDriverWait timeout.
 
 **Returns:**  
