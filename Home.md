@@ -30,6 +30,22 @@ var wait = new WebDriverWait(driver, TimeSpan.FromSeconds(5));
 
 wait.UntilTitle().Is("titleToCheck", 20);
 ```
+### Condition return type
+From the latest update, the methods which returned a `bool` will now return a `Condition` type. The `Condition` object has two properties `Result` which is a `bool` and `error` which is a `string`.
+Methods which return an `IWebElement` will have a generic method to allow you to specify the `Condition` object as the return type, see examples below.
+This allows you to use the WebDriverWaitExtensions but return an object you can use with Asserts. You can then retain the helpful errors which are thrown by the conditions.
+
+**Method use to return `bool`:**
+```c#
+var condition = wait.UntilUrl().ToBe("My Title");
+Assert.IsTrue(condition.Result, condition.Error);
+```
+**Specifying the return type:**
+```c#
+var condition = wait.UntilElement().IsVisible<Condition>(_myLocator);
+Assert.IsTrue(condition.Result, condition.Error);
+```
+
 ## Methods
 Each method provides different conditions that are expected to be met.  
   
