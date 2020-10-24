@@ -26,7 +26,7 @@ UntilText().IsNotPresentInElementAttribute<Condition>(IWebElement element, strin
 `waitTimeInSeconds` - the time in seconds which is used to overwrite the WebDriverWait timeout.
 
 **Returns:**  
-The `IWebElement` once the element attribute does not contain the given text; otherwise, `NoSuchElementException` if the element is not found or `NotExpectedException` if the text is present in the element attribute.
+The `IWebElement` once the element attribute does not contain the given text; otherwise, `NoSuchElementException` if the element is not found or `NotExpectedException` if the text is present in the element attribute.  
 or  
 A `Condition` object providing the condition result and error if encountered. 
 
