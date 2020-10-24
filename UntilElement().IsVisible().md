@@ -12,6 +12,10 @@ UntilElement().IsVisible(By locator)
 UntilElement().IsVisible(By locator, int waitTimeInSeconds)
 UntilElement().IsVisible(IWebElement element)
 UntilElement().IsVisible(IWebElement element, int waitTimeInSeconds)
+UntilElement().IsVisible<Condition>(By locator)
+UntilElement().IsVisible<Condition>(By locator, int waitTimeInSeconds)
+UntilElement().IsVisible<Condition>(IWebElement element)
+UntilElement().IsVisible<Condition>(IWebElement element, int waitTimeInSeconds)
 ```
 
 **Parameters:**  
@@ -20,7 +24,9 @@ UntilElement().IsVisible(IWebElement element, int waitTimeInSeconds)
 `waitTimeInSeconds` - the time in seconds which is used to overwrite the WebDriverWait timeout.  
 
 **Returns:**  
-The 'IWebElement' once it is located and visible; otherwise, 'NoSuchElementException' if the element is not found or 'NotExpectedException' if the element is not displayed.
+The `IWebElement` once it is located and visible; otherwise, `NoSuchElementException` if the element is not found or `NotExpectedException` if the element is not displayed.  
+or  
+A `Condition` object providing the condition result and error if encountered.
 
 **Usage:**  
 ```c#
@@ -28,6 +34,17 @@ var driver = new ChromeDriver();
 var wait = new WebDriverWait(driver, TimeSpan.FromSeconds(5));    
 
 wait.UntilElement().IsVisible(By.Id("myId")); 
+```
+or
+```c#
+wait.UntilElement().IsVisible(By.Id("myId"))
+.Click();
+```
+or
+```c#
+var condition = wait.UntilElement().IsVisible(By.Id("myId")); 
+
+Assert.IsTrue(condition.Result, condition.Error);
 ```
 
 **Exception example:**  
