@@ -12,6 +12,10 @@ UntilText().ToBePresentInElement(By locator, string text)
 UntilText().ToBePresentInElement(By locator, string text, int waitTimeInSeconds)
 UntilText().ToBePresentInElement(IWebElement element, string text)
 UntilText().ToBePresentInElement(IWebElement element, string text, int waitTimeInSeconds)
+UntilText().ToBePresentInElement<Condition>(By locator, string text)
+UntilText().ToBePresentInElement<Condition>(By locator, string text, int waitTimeInSeconds)
+UntilText().ToBePresentInElement<Condition>(IWebElement element, string text)
+UntilText().ToBePresentInElement<Condition>(IWebElement element, string text, int waitTimeInSeconds)
 ```
 
 **Parameters:**  
@@ -21,14 +25,27 @@ UntilText().ToBePresentInElement(IWebElement element, string text, int waitTimeI
 `waitTimeInSeconds` - the time in seconds which is used to overwrite the WebDriverWait timeout.  
 
 **Returns:**  
-The `IWebElement` once the element contains the given text; otherwise, `NoSuchElementException` if the element is not found or `NotExpectedException` if the text is not present in the element.
+The `IWebElement` once the element contains the given text; otherwise, `NoSuchElementException` if the element is not found or `NotExpectedException` if the text is not present in the element.  
+or  
+A `Condition` object providing the condition result and error if encountered. 
 
 **Usage:**  
 ```c#
 var driver = new ChromeDriver();
 var wait = new WebDriverWait(driver, TimeSpan.FromSeconds(5));    
 
-Wait.UntilText().ToBePresentInElement(By.Id("myId"), "example text");
+wait.UntilText().ToBePresentInElement(By.Id("myId"), "example text");
+```
+or
+```c#
+wait.UntilText().ToBePresentInElement(By.Id("myId"), "example text")
+.Click();
+```
+or
+```c#
+var condition = wait.UntilText().ToBePresentInElement<Condition>(By.Id("myId"), "example text");
+
+Assert.IsTrue(condition.Result, condition.Error);
 ```
 
 **Exception example:**  
