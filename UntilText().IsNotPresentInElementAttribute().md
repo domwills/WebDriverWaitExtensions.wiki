@@ -12,6 +12,10 @@ UntilText().IsNotPresentInElementAttribute(By locator, string attribute, string 
 UntilText().IsNotPresentInElementAttribute(By locator, string attribute, string text, int waitTimeInSeconds)
 UntilText().IsNotPresentInElementAttribute(IWebElement element, string attribute, string text)
 UntilText().IsNotPresentInElementAttribute(IWebElement element, string attribute, string text, int waitTimeInSeconds)
+UntilText().IsNotPresentInElementAttribute<Condition>(By locator, string attribute, string text)
+UntilText().IsNotPresentInElementAttribute<Condition>(By locator, string attribute, string text, int waitTimeInSeconds)
+UntilText().IsNotPresentInElementAttribute<Condition>(IWebElement element, string attribute, string text)
+UntilText().IsNotPresentInElementAttribute<Condition>(IWebElement element, string attribute, string text, int waitTimeInSeconds)
 ```
 
 **Parameters:**  
@@ -23,6 +27,8 @@ UntilText().IsNotPresentInElementAttribute(IWebElement element, string attribute
 
 **Returns:**  
 The `IWebElement` once the element attribute does not contain the given text; otherwise, `NoSuchElementException` if the element is not found or `NotExpectedException` if the text is present in the element attribute.
+or  
+A `Condition` object providing the condition result and error if encountered. 
 
 **Usage:**  
 ```c#
@@ -30,6 +36,17 @@ var driver = new ChromeDriver();
 var wait = new WebDriverWait(driver, TimeSpan.FromSeconds(5));    
 
 wait.UntilText().IsNotPresentInElementAttribute(By.Id("myId"), "exampleAttribute", "example text");
+```
+or
+```c#
+wait.UntilText().IsNotPresentInElementAttribute(By.Id("myId"), "exampleAttribute", "example text")
+.Click();
+```
+or
+```c#
+var condition = wait.UntilText().IsNotPresentInElementAttribute<Condition>(By.Id("myId"), "exampleAttribute", "example text");
+
+Assert.IsTrue(condition.Result, condition.Error);
 ```
 
 **Exception example:**  
