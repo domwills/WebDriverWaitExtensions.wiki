@@ -26,7 +26,7 @@ A `Condition` object providing the condition result and error if encountered.
 var driver = new ChromeDriver();
 var wait = new WebDriverWait(driver, TimeSpan.FromSeconds(5));    
 
-condition = wait.UntilElement().DoesNotExist(By.Id("myId"));
+wait.UntilElement().DoesNotExist(By.Id("myId"));
 ```
 or
 ```c#
