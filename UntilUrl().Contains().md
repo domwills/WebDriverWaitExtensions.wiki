@@ -17,7 +17,7 @@ UntilUrl().Contains(string fraction, int waitTimeInSeconds)
 `waitTimeInSeconds` - the time in seconds which is used to overwrite the WebDriverWait timeout.
 
 **Returns:**  
-`true` when the URL contains the text; otherwise, `NotExpectedException`.  
+A `Condition` object providing the condition result and error if encountered. 
 
 **Usage:**  
 ```c#
@@ -26,6 +26,13 @@ var wait = new WebDriverWait(driver, TimeSpan.FromSeconds(5));
 
 wait.UntilUrl().Contains("example");
 ```
+or
+```c#
+var condition = wait.UntilUrl().Contains("example");
+
+Assert.IsTrue(condition.Result, condition.Error);
+```
+
 **Exception example:**  
 ```
 Message: WebDriverWaitExtensions.NotExpectedException : The URL doesn't contain 'example'.  
