@@ -42,7 +42,7 @@ wait.UntilElement().IsVisible(By.Id("myId"))
 ```
 or
 ```c#
-var condition = wait.UntilElement().IsVisible(By.Id("myId")); 
+var condition = wait.UntilElement().IsVisible<Condition>(By.Id("myId")); 
 
 Assert.IsTrue(condition.Result, condition.Error);
 ```
