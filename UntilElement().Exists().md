@@ -10,6 +10,8 @@ UntilElement().Exists()
 ```c#
 UntilElement().Exists(By locator)
 UntilElement().Exists(By locator, int waitTimeInSeconds)
+UntilElement().Exists<Condition>(By locator)
+UntilElement().Exists<Condition>(By locator, int waitTimeInSeconds)
 ```
 
 **Parameters:**  
@@ -18,6 +20,8 @@ UntilElement().Exists(By locator, int waitTimeInSeconds)
 
 **Returns:**  
 The `IWebElement` once it is located; otherwise, `NoSuchElementException`.  
+or  
+A `Condition` object providing the condition result and error if encountered. 
 
 **Usage:**  
 ```c#
@@ -25,4 +29,15 @@ var driver = new ChromeDriver();
 var wait = new WebDriverWait(driver, TimeSpan.FromSeconds(5));    
 
 wait.UntilElement().Exists(By.Id("myId"));
+```
+or
+```c#
+wait.UntilElement().Exists(By.Id("myId"))
+.Click();
+```
+or
+```c#
+var condition = wait.UntilElement().Exists<Condition>(By.Id("myId"));
+
+Assert.IsTrue(condition.Result, condition.Error);
 ```
