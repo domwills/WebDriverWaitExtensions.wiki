@@ -12,6 +12,10 @@ UntilText().ToBePresentInElementCssValue(By locator, string cssValue, string tex
 UntilText().ToBePresentInElementCssValue(By locator, string cssValue, string text, int waitTimeInSeconds)
 UntilText().ToBePresentInElementCssValue(IWebElement element, string cssValue, string text)
 UntilText().ToBePresentInElementCssValue(IWebElement element, string cssValue, string text, int waitTimeInSeconds)
+UntilText().ToBePresentInElementCssValue<Condition>(By locator, string cssValue, string text)
+UntilText().ToBePresentInElementCssValue<Condition>(By locator, string cssValue, string text, int waitTimeInSeconds)
+UntilText().ToBePresentInElementCssValue<Condition>(IWebElement element, string cssValue, string text)
+UntilText().ToBePresentInElementCssValue<Condition>(IWebElement element, string cssValue, string text, int waitTimeInSeconds)
 ```
 
 **Parameters:**  
@@ -22,14 +26,27 @@ UntilText().ToBePresentInElementCssValue(IWebElement element, string cssValue, s
 `waitTimeInSeconds` - the time in seconds which is used to overwrite the WebDriverWait timeout.  
 
 **Returns:**  
-The `IWebElement` once the element CSS value contains the given text; otherwise, `NoSuchElementException` if the element is not found or `NotExpectedException` if the text is not present in the element CSS value.
+The `IWebElement` once the element CSS value contains the given text; otherwise, `NoSuchElementException` if the element is not found or `NotExpectedException` if the text is not present in the element CSS value.  
+or  
+A `Condition` object providing the condition result and error if encountered. 
 
 **Usage:**  
 ```c#
 var driver = new ChromeDriver();
 var wait = new WebDriverWait(driver, TimeSpan.FromSeconds(5));    
 
-Wait.UntilText().ToBePresentInElementCssValue(By.Id("myId"), "exampleCssValue", "example text");
+wait.UntilText().ToBePresentInElementCssValue(By.Id("myId"), "exampleCssValue", "example text");
+```
+or
+```c#
+wait.UntilText().ToBePresentInElementCssValue(By.Id("myId"), "exampleCssValue", "example text")
+.Click();
+```
+or
+```c#
+var condition = wait.UntilText().ToBePresentInElementCssValue<Condition>(By.Id("myId"), "exampleCssValue", "example text");
+
+Assert.IsTrue(condition.Result, condition.Error);
 ```
 
 **Exception example:**  
