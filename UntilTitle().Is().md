@@ -17,7 +17,7 @@ UntilTitle().Is(string title, int waitTimeInSeconds)
 `waitTimeInSeconds` - the time in seconds which is used to overwrite the WebDriverWait timeout.
 
 **Returns:**  
-`true` when the title matches; otherwise, `false`.
+A `Condition` object providing the condition result and error if encountered. 
 
 **Usage:**  
 ```c#
@@ -26,6 +26,13 @@ var wait = new WebDriverWait(driver, TimeSpan.FromSeconds(5));
 
 wait.UntilTitle().Is("titleToCheck");
 ```
+or
+```c#
+var condition = wait.UntilTitle().Is("titleToCheck");
+
+Assert.IsTrue(condition.Result, condition.Error);
+```
+
 **Exception example:**
 ```
 Message: WebDriverWaitExtensions.NotExpectedException : The browser window title doesn't match 'titleToCheck'.
