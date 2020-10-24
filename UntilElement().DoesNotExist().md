@@ -10,6 +10,8 @@ UntilElement().DoesNotExist()
 ```c#
 UntilElement().DoesNotExist(By locator)
 UntilElement().DoesNotExist(By locator, int waitTimeInSeconds)
+UntilElement().DoesNotExist<Condition>(By locator)
+UntilElement().DoesNotExist<Condition>(By locator, int waitTimeInSeconds)
 ```
 
 **Parameters:**  
@@ -17,12 +19,18 @@ UntilElement().DoesNotExist(By locator, int waitTimeInSeconds)
 `waitTimeInSeconds` - the time in seconds which is used to overwrite the WebDriverWait timeout. 
 
 **Returns:**  
-`true` when the element is not found; otherwise, `NotExpectedException`.  
+A `Condition` object providing the condition result and error if encountered. 
 
-**Usage:**  
+**Usage examples:**  
 ```c#
 var driver = new ChromeDriver();
 var wait = new WebDriverWait(driver, TimeSpan.FromSeconds(5));    
 
-wait.UntilElement().DoesNotExist(By.Id("myId"));
+condition = wait.UntilElement().DoesNotExist(By.Id("myId"));
+```
+or
+```c#
+var condition = wait.UntilElement().DoesNotExist(By.Id("myId"));
+
+Assert.IsTrue(condition.Result, condition.Error);
 ```
