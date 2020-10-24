@@ -12,6 +12,10 @@ UntilElement().StopsMoving(By locator)
 UntilElement().StopsMoving(By locator, int waitTimeInSeconds)
 UntilElement().StopsMoving(IWebElement element)
 UntilElement().StopsMoving(IWebElement element, int waitTimeInSeconds)
+UntilElement().StopsMoving<Condition>(By locator)
+UntilElement().StopsMoving<Condition>(By locator, int waitTimeInSeconds)
+UntilElement().StopsMoving<Condition>(IWebElement element)
+UntilElement().StopsMoving<Condition>(IWebElement element, int waitTimeInSeconds)
 ```
 
 **Parameters:**  
@@ -20,7 +24,9 @@ UntilElement().StopsMoving(IWebElement element, int waitTimeInSeconds)
 `waitTimeInSeconds` - the time in seconds which is used to overwrite the WebDriverWait timeout.  
 
 **Returns:**  
-The `IWebElement` once the given element has stopped moving; otherwise, `NoSuchElementException` if the element is not found or `NotExpectedException` if the element doesn't stop moving.
+The `IWebElement` once the given element has stopped moving; otherwise, `NoSuchElementException` if the element is not found or `NotExpectedException` if the element doesn't stop moving.  
+or  
+A `Condition` object providing the condition result and error if encountered.
 
 **Usage:**  
 ```c#
@@ -28,6 +34,17 @@ var driver = new ChromeDriver();
 var wait = new WebDriverWait(driver, TimeSpan.FromSeconds(5));    
 
 wait.UntilElement().StopsMoving(By.Id("myId")); 
+```
+or
+```c#
+wait.UntilElement().StopsMoving(By.Id("myId"))
+.Click(); 
+```
+or
+```c#
+var condition = wait.UntilElement().StopsMoving<Condition>(By.Id("myId"));
+
+Assert.IsTrue(condition.Result, condition.Error);
 ```
 
 **Exception example:**  
