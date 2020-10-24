@@ -42,7 +42,7 @@ wait.UntilElement().IsFocused(By.Id("myId"))
 ```
 or
 ```c#
-var condition = wait.UntilElement().IsFocused(By.Id("myId")); 
+var condition = wait.UntilElement().IsFocused<Condition>(By.Id("myId")); 
 
 Assert.IsTrue(condition.Result, condition.Error);
 ```
