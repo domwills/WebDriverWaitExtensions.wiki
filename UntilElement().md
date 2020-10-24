@@ -3,6 +3,7 @@ The `UntilElement()` method will provide expected conditions that will be relate
 **Methods:**  
 [UntilElement().DoesNotExist()](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilElement().DoesNotExist())  
 [UntilElement().Exists()](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilElement().Exists())  
+[UntilElement().IsFocused()](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilElement().IsFocused())  
 [UntilElement().IsNotVisible()](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilElement().IsNotVisible())  
 [UntilElement().IsVisible()](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilElement().IsVisible())  
 [UntilElement().SelectionStateToBe()](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilElement().SelectionStateToBe())  
