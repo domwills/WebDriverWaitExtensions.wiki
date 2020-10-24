@@ -17,7 +17,7 @@ UntilTitle().Contains(string title, int waitTimeInSeconds)
 `waitTimeInSeconds` - the time in seconds which is used to overwrite the WebDriverWait timeout.  
 
 **Returns:**  
-`true` when the title matches; otherwise, `NotExpectedException`.
+A `Condition` object providing the condition result and error if encountered. 
 
 **Usage:**  
 ```c#
@@ -25,6 +25,12 @@ var driver = new ChromeDriver();
 var wait = new WebDriverWait(driver, TimeSpan.FromSeconds(5));    
 
 wait.UntilTitle().Contains("fragmentToCheck");
+```
+or
+```c#
+var condition = wait.UntilTitle().Contains("fragmentToCheck");
+
+Assert.IsTrue(condition.Result, condition.Error);
 ```
 
 **Exception example:**  
