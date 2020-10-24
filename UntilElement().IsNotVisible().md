@@ -17,7 +17,7 @@ UntilElement().IsNotVisible(By locator, int waitTimeInSeconds)
 `waitTimeInSeconds` - the time in seconds which is used to overwrite the WebDriverWait timeout.  
 
 **Returns:**  
-`true` if the element is not displayed; otherwise, `NotExpectedException`.  
+A `Condition` object providing the condition result and error if encountered. 
 
 **Usage:**  
 ```c#
@@ -25,6 +25,12 @@ var driver = new ChromeDriver();
 var wait = new WebDriverWait(driver, TimeSpan.FromSeconds(5));    
 
 wait.UntilElement().IsNotVisible(By.Id("myId")); 
+```
+or
+```c#
+var condition = wait.UntilElement().IsNotVisible(By.Id("myId")); 
+
+Assert.IsTrue(condition.Result, condition.Error);
 ```
 
 **Exception example:**  
