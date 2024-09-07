@@ -1,7 +1,7 @@
-# UntilAlert().IsSwitchedTo()
+# Description
 An expectation for checking whether the given alert is available to switch to. If the alert is available it switches the given driver to the specified alert.
 
-## Variations
+# Variations
 ```c#
 UntilAlert().IsSwitchedTo()
 UntilAlert().IsSwitchedTo(TimeSpan timeout)
