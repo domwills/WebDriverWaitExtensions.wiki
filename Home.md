@@ -1,56 +1,49 @@
-# WebDriverWaitExtensions
+# WebDriverWait Extensions
 
-## Description
+## About
 
-This is an extension class for the WebDriverWait object which provides helpful wait conditions. This builds on the Expected Conditions class which was previously included with Selenium. Each method will now provide a meaningful exception rather than the standard WebDriverTimeoutException exception.  
-  
-**Old error message:**
-```
-Message: OpenQA.Selenium.WebDriverTimeoutException : Timed out after 10 seconds
-```
-**New error message:**
-```
-Message: WebDriverWaitExtensions.NotExpectedException : The URL doesn't match 'www.different.com'.
+WebDriverWait Extensions is a C# library that provides extension methods for the WebDriverWait class in Selenium WebDriver. It is designed to simplify the process of waiting for certain conditions to be met in a web page when automating browser interactions.
 
-Current URL: www.example.co.uk
-Expected URL: www.different.com
-```
-## Usage
-The package will provide extension methods which can be used as follows:
-```c#
-var driver = new ChromeDriver();
-var wait = new WebDriverWait(driver, TimeSpan.FromSeconds(5));    
+There has been a lot of focus on the returned error messages when the condition isn't met which will even include the name of the parameter. This is especially helpful when using the page object model.
 
-wait.UntilTitle().Is("titleToCheck");
+```csharp
+var signUpButton = By.Id("sign-up");
+var wait = new WebDriverWait(driver, TimeSpan.FromSeconds(10));
+wait.UntilElement().IsVisible(signUpButton);
 ```
-Every method will allow you to provide an `int` which can be used to override the WebDriverWait timeout property. The code below would wait 20 seconds for the expected condition instead of the 5 seconds which was set when the object was created.
-```c#
-var driver = new ChromeDriver();
-var wait = new WebDriverWait(driver, TimeSpan.FromSeconds(5));    
+In the above example the element was found but was not visible which returned the follow error:
+```
+Locator Name: 'signUpButton'
+Locator: 'By.Id: sign-up']'
+Displayed: False
+Enabled: True
+Location: {X=90,Y=110}
+Selected: False
+Size: {Width=211, Height=66}
+TagName: a
+Text: ''
+```
+You can use the 'out' keyword to return a `Condition` object which will contain the condition result and will contain the error if one occured. This allows you to use these wait conditions as asserts.
 
-wait.UntilTitle().Is("titleToCheck", 20);
-```
-### Condition return type
-From the latest update, the methods which returned a `bool` will now return a `Condition` type. The `Condition` object has two properties `Result` which is a `bool` and `error` which is a `string`.
-Methods which return an `IWebElement` will have a generic method to allow you to specify the `Condition` object as the return type, see examples below.
-This allows you to use the WebDriverWaitExtensions but return an object you can use with Asserts. You can then retain the helpful errors which are thrown by the conditions.
-
-**Method use to return `bool`:**
-```c#
-var condition = wait.UntilUrl().ToBe("My Title");
-Assert.IsTrue(condition.Result, condition.Error);
-```
-**Specifying the return type:**
-```c#
-var condition = wait.UntilElement().IsVisible<Condition>(_myLocator);
-Assert.IsTrue(condition.Result, condition.Error);
+If we had a method to determine an element was visible which we use in an assert, and wanted to ensure we have a wait to give it enough time to become visible, we have an issue where it'll always return true otherwise it'll throw an exception.
+Using the `Condition` object we can suppress the exception and allow the condition to run and return the result.
+```csharp
+wait.UntilElement().IsVisible(signUpButton, out var condition);
+Assert.That(condition.Result, Is.True, condition.Error);
 ```
 
-## Methods
-Each method provides different conditions that are expected to be met.  
-  
-[UntilElement()](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilElement())  
-[UntilFrame()](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilFrame())  
-[UntilText()](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilText())  
-[UntilTitle()](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilTitle())  
-[UntilUrl()](https://github.com/expectedresult/WebDriverWaitExtensions/wiki/UntilUrl())  
+## Features
+
+The library provides the following features:
+
+- **Alert Conditions**: Methods for handling alert conditions.
+- **Element Conditions**: Methods for handling element conditions.
+- **Frame Conditions**: Methods for handling frame conditions.
+- **Text in Element Conditions**: Methods for handling text in element conditions.
+- **Title Conditions**: Methods for handling title conditions.
+- **URL Conditions**: Methods for handling URL conditions.
+
+## Donate
+If you find this project useful and would like to support its development, please consider making a donation. 
+Your contributions help to improve and maintain the project.  
+[Donate via PayPal](https://paypal.me/expectedresult)
