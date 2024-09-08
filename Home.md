@@ -24,7 +24,7 @@ TagName: a
 Text: ''
 ```
 You can use the 'out' keyword to return a `Condition` object which will contain the condition result and will contain the 
-error if one occured. This allows you to use these wait conditions as asserts.
+error if one occurred. This allows you to use these wait conditions as asserts.
 
 If we had a method to check if an element is visible for use in an assert, and we wanted to ensure it waits long enough to 
 become visible, it would either always return true or throw an exception. By using the Condition object, we can suppress the 
