@@ -1,5 +1,5 @@
 # Description
-An expectation for checking that an element is not present on the DOM of a page.
+An expectation for checking that an element is present on the DOM of a page and visible. Visibility means that the element is not only displayed but also has a height and width that is greater than 0.
 
 # Variations
 ```c#
