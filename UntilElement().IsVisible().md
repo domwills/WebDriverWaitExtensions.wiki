@@ -1,0 +1,8 @@
+# Description
+An expectation for checking that an element is not present on the DOM of a page.
+
+# Variations
+UntilElement().IsVisible(By locator)
+UntilElement().IsVisible(By locator, TimeSpan timeout)
+UntilElement().IsVisible(By locator, out Condition condition)
+UntilElement().IsVisible(By locator, TimeSpan timeout, out Condition condition)
