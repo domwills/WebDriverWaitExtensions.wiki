@@ -12,3 +12,4 @@ Contains methods for handling element conditions.
 - [UntilElement().IsFocused()](https://github.com/domwills/WebDriverWaitExtensions/wiki/UntilElement().IsFocused())
 - [UntilElement().AttributeExists()](https://github.com/domwills/WebDriverWaitExtensions/wiki/UntilElement().AttributeExists())
 - [UntilElement().AttributeDoesNotExist()](https://github.com/domwills/WebDriverWaitExtensions/wiki/UntilElement().AttributeDoesNotExist())
+- [UntilElement().IsClicked()](https://github.com/domwills/WebDriverWaitExtensions/wiki/UntilElement().IsClicked())
